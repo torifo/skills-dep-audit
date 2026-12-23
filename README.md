@@ -69,3 +69,9 @@ cp -r /tmp/skills-dep-audit/dep-audit ~/.claude/skills/
 #### 関連スキル
 
 - [skills-dead-code](https://github.com/torifo/skills-dead-code) — 未使用の依存関係を引き込む未使用コードを削除する
+
+---
+
+## License / ライセンス
+
+[MIT](LICENSE) © 2026 torifo
